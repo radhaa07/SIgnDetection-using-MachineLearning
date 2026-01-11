@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <title>SignEye</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/homestyle.css' %}">
+    <link rel="icon" type="image/png" href="/static/img/sign.png">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   </head>
+  <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+  </style>
+<body>
+  <header>
+    <nav class="navbar">
+    <div class="logo"><img src="/static/img/sign.png" style="height:50px"><p style="text-decoration: none;
+  font-size: 22px;
+  color: #000;
+  font-weight: 500;
+  margin-left: 60px;
+  margin-top: -40px;">SignEye</p></div>
+      <ul class="menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="about">About Us</a></li>
+        <li><a href="help">Help</a></li>
+        <li><a href="learnsigns">Learn Signs</a></li>
+        <li><a href="contact">Contact Us</a></li>
+      </ul>
+      <div class="buttons">
+        <a href="signdetector"> Start Detection </a>
+
+      </div>
+    </nav>
+
+     <div class="text-content">
+       <div class="text">Welcome To </div>
+       <div class="name">SignEye</div>
+       <div class="job">
+         <div class="job">
+            <div class="typing-text">
+              <span class="one">An Indian Sign Language Detector</span>
+            </div>
+          </div>
+       </div>
+     </div>
+     <div class="image-area">
+            <img src="/static/img/home.png" alt="Home">
+        </div>
+  </header>
+</body>
+</html>

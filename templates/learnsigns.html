@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   <link rel="icon" type="image/png" href="/static/img/sign.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignEye</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+      body{
+      background-image: linear-gradient( 140deg, white  40%, #81FCE6 80%);
+      background-attachment: fixed;
+
+      }
+
+
+      #general-signs {
+          height:90vh;
+          width: 100%;
+          display: flex;
+          justify-content: center;
+           margin-left: auto;
+    margin-right: auto;
+
+      }
+
+
+      #alphabetical-signs {
+          height: 175vh;
+          width: 100%;
+          display: flex;
+
+
+      }
+
+      #Number-signs {
+          height:90vh;
+          width: 100%;
+          display: flex;
+          justify-content: center;
+          margin-left: auto;
+          margin-right: auto;
+
+      }
+
+       .navbar{
+  margin: auto;
+  width: 100%;
+  padding: 35px 50px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .menu{
+  display: flex;
+  flex-wrap: wrap;
+}
+.navbar .logo p{
+  text-decoration: none;
+  font-size: 22px;
+  color: #000;
+  font-weight: 500;
+      margin-left: 60px;
+    margin-top: -40px;
+}
+      .navbar .buttons a{
+  outline: none;
+  color: #f2f2f2;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 12px;
+  padding: 6px 15px;
+  border: none;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-image: linear-gradient( 135deg, #ff9a9e  10%, #F6416C 100%);
+}
+      .flex-wrap
+      {
+      margin-left:100px;
+      }
+
+  </style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+      <div class="logo"><img src="/static/img/sign.png" style="height:50px"><p>SignEye</p></div>
+      <ul class="menu">
+        <li><b>Welcome to SignEye</b></li>
+      </ul>
+      <div class="buttons">
+        <a href="/"> Back </a>
+
+      </div>
+    </nav>
+
+
+
+      <section id="general-signs" class="text-gray-600 body-font">
+        <div class="container px-5 py-24 mx-auto">
+          <div class="flex flex-wrap -m-4">
+                <div class="flex flex-wrap w-full mb-5 flex-col items-center text-center" style="margin-top: 50px ;">
+                  <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">General Signs</h1>
+                </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center w-auto h-auto block" src="/static/img/GeneralSigns/Goodbye.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center w-auto h-auto block" src="/static/img/GeneralSigns/Hello.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center w-auto h-auto block" src="/static/img/GeneralSigns/I love you.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center w-auto h-auto block" src="/static/img/GeneralSigns/Love.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/No.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/Please.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/Sorry.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/Thank You.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/Yes.png">
+              </a>
+            </div>
+            <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+              <a class="block relative h-48 rounded overflow-hidden">
+                <img alt="ecommerce" class="object-cover object-center  w-auto h-auto block" src="/static/img/GeneralSigns/You Are Welcome.png">
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+        <section id="alphabetical-signs" class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+          <div class="flex flex-wrap w-full mb-5 flex-col items-center text-center" style="margin-top: 50px ;">
+            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">Alphabetical Signs</h1>
+          </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/A_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/B_1.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/C_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/D_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/E_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/F_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/G_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/H_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/I.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/J_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/K_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/L_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/M.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/N_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/O_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/P_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/Q.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/R_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/S_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/T_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/U.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/V.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/W_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/X_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/Y_0.jpg">
+        </a>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="/static/img/AlphabetSigns/Z.jpg">
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="Number-signs" class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+          <div class="flex flex-wrap w-full mb-5 flex-col items-center text-center" style="margin-top: 50px ;">
+            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">Number Signs</h1>
+          </div>
+      <div class="lg:w-1/5 md:w-1/3 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-auto h-full block " src="/static/img/NumberSigns/1.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-auto h-full block" src="/static/img/NumberSigns/2.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-auto h-full block" src="/static/img/NumberSigns/3.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-auto h-full block" src="/static/img/NumberSigns/4.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/5.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/6.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/7.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/8.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/9.png">
+        </a>
+      </div>
+      <div class="lg:w-1/5 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center  w-auto h-full block" src="/static/img/NumberSigns/10.png">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+
+</html>
